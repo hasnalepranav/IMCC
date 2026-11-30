@@ -33,29 +33,50 @@
 # e1.display()
 
 
-class Vehicle:
-    def __init__(self, engine):
-        self.engine = engine
+# class Vehicle:
+#     def __init__(self, engine):
+#         self.engine = engine
 
-    def display(self):
-        print("Engine Type:", self.engine)
-
-
-class Car:
-    def __init__(self, cname, engine):
-        self.cname = cname
-        self.engine = engine
-
-    def car_display(self):
-        print("Car Name:", self.cname)
-        self.engine.display()
+#     def display(self):
+#         print("Engine Type:", self.engine)
 
 
-# Create Engine object
-v1 = Vehicle("Petrol")
+# class Car:
+#     def __init__(self, cname, engine):
+#         self.cname = cname
+#         self.engine = engine
 
-# Pass Engine object to Car
-c1 = Car("BMW", v1)
+#     def car_display(self):
+#         print("Car Name:", self.cname)
+#         self.engine.display()
 
-# Display details
-c1.car_display()
+
+# # Create Engine object
+# v1 = Vehicle("Petrol")
+
+# # Pass Engine object to Car
+# c1 = Car("BMW", v1)
+
+# # Display details
+# c1.car_display()
+
+import asyncio
+
+
+async def task1():
+    print("Task 1 started")
+    await asyncio.sleep(2)
+    print("Task 1 completed")
+
+
+async def task2():
+    print("Task 2 started")
+    await asyncio.sleep(2)
+    print("Task 2 completed")
+
+
+async def main():
+    await asyncio.gather(task1(), task2())
+
+
+asyncio.run(main())
