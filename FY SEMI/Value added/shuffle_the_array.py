@@ -7,7 +7,6 @@ def shuffleArray(arr: list[int], n: int) -> list[int]:
 
     return result
 
-
 if __name__ == "__main__":
     arr = [2, 5, 1, 3, 4, 7]
     n = 3
